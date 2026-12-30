@@ -1,358 +1,110 @@
-<!--
-══════════════════════════════════════════════════════════════════════════════
-  THEME: Warm luxury (amber / gold / bronze on espresso). All badges are
-  <img> tags so GitHub always renders them.
-  HERO: neofetch-style ASCII card — dark_mode.svg / light_mode.svg at repo root
-  (regenerate with the local Pillow script; the photo is embedded as text, not
-  uploaded). The old banner still lives at assets/header.svg if you want it back.
-  TO FILL IN:
-   • Résumé → add an <a> button with your CV link when you have one
-   • Client Feedback → add a section with a verified direct quote + attribution
-  AUTO: snake.svg (snake.yml, output branch)
-══════════════════════════════════════════════════════════════════════════════
--->
+<p align="center">
+  <a href="https://rudraksh-bharti.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="art/hero-dark.svg">
+      <img src="art/hero-light.svg" width="100%" alt="Rudraksh Bharti, spelled in fourteen paper lanterns held up by fourteen tiny paper workers on a mountain ridge">
+    </picture>
+  </a>
+</p>
 
-<div align="center">
+<h3 align="center">You describe the boring part. I ship the agent that does it.</h3>
 
-<a href="https://github.com/CTAGRAM">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CTAGRAM/CTAGRAM/main/dark_mode.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CTAGRAM/CTAGRAM/main/light_mode.svg" />
-    <img width="100%" alt="Rudraksh Bharti — AI Automation Engineer & Founder of ASTITWA AI" src="https://raw.githubusercontent.com/CTAGRAM/CTAGRAM/main/dark_mode.svg" />
-  </picture>
-</a>
+<p align="center">
+  AI automation engineer in Pune, India. I build voice agents, scraping pipelines,
+  LLM apps and workflow automation for founders in the UK and Poland.
+</p>
 
-<a href="https://github.com/CTAGRAM">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F59E0B&center=true&vCenter=true&width=820&height=60&lines=AI+Automation+Engineer+%26+Founder+of+ASTITWA+AI;Building+AI+Agents%2C+Voice+Systems+%26+Automations;%2414%2C000%2B+Delivered+for+UK+%26+Poland+Clients;Turning+Complex+Operations+Into+Simple+Workflows" alt="Typing SVG" />
-</a>
+<p align="center">
+  <a href="https://rudraksh-bharti.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/rudraksh-bharti-7579722ba">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/OCTAAIAG">X</a> &nbsp;·&nbsp;
+  <a href="mailto:rudrabhar21@gmail.com">Email</a>
+</p>
 
-<br/>
+<p align="center"><sub>The ridge they stand on is my last 52 weeks on GitHub, redrawn every day.</sub></p>
 
-<img src="https://img.shields.io/badge/B.Tech%20CSE-B45309?style=for-the-badge&logoColor=white" alt="Degree" />
-<img src="https://img.shields.io/badge/MIT%20ADT%20University-92400E?style=for-the-badge&logo=googlescholar&logoColor=white" alt="University" />
-<img src="https://img.shields.io/badge/Pune%2C%20India-D97706?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+<br>
 
-<br/>
+<a href="https://github.com/CTAGRAM/ledge"><picture><source media="(prefers-color-scheme: dark)" srcset="art/ledge-dark.svg"><img src="art/ledge-light.svg" align="left" width="42%" alt="A light slides up the left edge of a giant trackpad and the sun brightens; another slides up the right edge and the volume rises"></picture></a>
 
-<a href="https://livewall.astitwa.ai/"><img src="https://img.shields.io/badge/Portfolio-D97706?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/rudraksh-bharti-7579722ba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:rudrabhar21@gmail.com"><img src="https://img.shields.io/badge/Email-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://x.com/OCTAAIAG"><img src="https://img.shields.io/badge/X-1A120B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://github.com/CTAGRAM"><img src="https://img.shields.io/badge/GitHub-1A120B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+### [Ledge](https://github.com/CTAGRAM/ledge)
 
-<br/><br/>
+Slide a finger along the edge of your Mac's trackpad to change brightness or volume. Free, native, and it contains no network code at all.
 
-<img src="https://komarev.com/ghpvc/?username=CTAGRAM&label=Profile%20Views&color=F59E0B&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/CTAGRAM?label=Followers&style=flat-square&color=B45309&logo=github&logoColor=white" alt="Followers" />
-<a href="https://github.com/CTAGRAM?tab=repositories"><img src="https://img.shields.io/badge/%E2%AD%90%20Star%20My%20Work-F59E0B?style=flat-square" alt="Stars" /></a>
+<sub>Swift · macOS 14+ · <a href="https://github.com/CTAGRAM/ledge/releases/latest">Download</a></sub>
 
-<br/><br/>
+<br clear="all">
 
-<a href="#about"><img src="https://img.shields.io/badge/About-3A2408?style=flat-square" alt="About" /></a>
-<a href="#stack"><img src="https://img.shields.io/badge/Tech%20Stack-3A2408?style=flat-square" alt="Tech Stack" /></a>
-<a href="#projects"><img src="https://img.shields.io/badge/Projects-3A2408?style=flat-square" alt="Projects" /></a>
-<a href="#experience"><img src="https://img.shields.io/badge/Experience-3A2408?style=flat-square" alt="Experience" /></a>
-<a href="#certs"><img src="https://img.shields.io/badge/Certifications-3A2408?style=flat-square" alt="Certifications" /></a>
-<a href="#analytics"><img src="https://img.shields.io/badge/Analytics-3A2408?style=flat-square" alt="Analytics" /></a>
-<a href="#connect"><img src="https://img.shields.io/badge/Connect-3A2408?style=flat-square" alt="Connect" /></a>
+<a href="https://github.com/CTAGRAM/DHWANI-UGV"><picture><source media="(prefers-color-scheme: dark)" srcset="art/dhwani-dark.svg"><img src="art/dhwani-light.svg" align="left" width="42%" alt="A small rover drives over rough ground from flag A to flag B, lighting its own way, under a crossed-out satellite"></picture></a>
 
-</div>
+### [DHWANI](https://github.com/CTAGRAM/DHWANI-UGV)
 
----
+A rover that drives from A to B without GPS. It maps, plans and decides on board, so it keeps going when the network doesn't. Built for Smart India Hackathon 2026.
 
-<a id="about"></a>
+<sub>Jetson Nano · OAK-D · ROS · <a href="https://dhwani-videos.vercel.app">Watch it drive</a></sub>
 
-## ☕ About Me
+<br clear="all">
 
-> **AI Automation Engineer & Founder of [ASTITWA AI](https://livewall.astitwa.ai/)** — I architect, build, and deploy production-grade AI systems and automation platforms for international clients, turning complex, manual business operations into reliable, autonomous, revenue-generating workflows.
+<a href="https://github.com/CTAGRAM/flare-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="art/flare-dark.svg"><img src="art/flare-light.svg" align="left" width="42%" alt="A glowing file lifts off a phone, crosses the gap and lands on a laptop with a ripple"></picture></a>
 
-- 💸 **Real-world impact** — production systems serving live users daily across the **UK, Poland & beyond**, generating **$14,000+** in direct client revenue and cutting manual operational costs by **60%+**.
-- 🧠 **AI & Generative Engineering** — LLM-driven agents, RAG pipelines, GPT-4 integrations, computer vision (OCR/barcode), and AI voice systems shipped to real products.
-- ⚙️ **End-to-End Automation** — **n8n**, web scraping (Playwright), VoIP/AI calling, event-driven webhooks, and API orchestration — from problem → architecture → deployment → measurable ROI.
-- 🌐 **Full-Stack & Product Mindset** — React Native/Expo, Node.js, FastAPI, PostgreSQL, Redis, Docker, cloud — I own the whole path from idea to shipped, scalable product.
-- 🎓 **B.Tech CSE @ MIT ADT University** — pairing strong CS & networking fundamentals with hands-on, real-world deployment.
+### [Flare](https://github.com/CTAGRAM/flare-releases)
 
-**🤝 Open To** — `AI / Automation Engineering Roles` • `Internships` • `Freelance Automation Projects` • `Open-Source Collaboration`
+Carry a file off the edge of your phone and it lands on your computer's desktop. No account, no cloud, nothing leaves your Wi‑Fi.
 
----
+<sub>Android · macOS · Windows · Linux · <a href="https://github.com/CTAGRAM/flare-releases/releases/latest">Download</a></sub>
 
-<a id="stack"></a>
+<br clear="all">
 
-## 🛠️ Tech Stack
+<a href="https://github.com/CTAGRAM/aiglass"><picture><source media="(prefers-color-scheme: dark)" srcset="art/aiglass-dark.svg"><img src="art/aiglass-light.svg" align="left" width="42%" alt="A giant pair of glasses: one lens keeps a passing worker in frame, the other answers with a voice"></picture></a>
 
-<div align="center">
+### [aiGlass](https://github.com/CTAGRAM/aiglass)
 
-**Languages**
+A self-hosted agent for Ray-Ban Meta glasses. It sees what you see, remembers it, and gets things done when you ask out loud.
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,php,swift,html,css&theme=dark" alt="languages" />
+<sub>Kotlin · MCP memory · ESP32 haptic band</sub>
 
-**Frontend**
+<br clear="all">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,vite,tailwind,flutter,expo,wordpress&theme=dark" alt="frontend" />
+<a href="https://github.com/CTAGRAM/slopgate"><picture><source media="(prefers-color-scheme: dark)" srcset="art/slopgate-dark.svg"><img src="art/slopgate-light.svg" align="left" width="42%" alt="Pull requests pass under a gate whose lamp turns gold for good ones and red for spam; each leaves with a label"></picture></a>
 
-**Backend & Databases**
+### [SlopGate](https://github.com/CTAGRAM/slopgate)
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,dotnet,postgres,mongodb,supabase,firebase,sqlite,appwrite&theme=dark" alt="backend" />
+Triages every pull request in about 100 ms. It labels, explains and never closes anything: the last call stays with a human.
 
-**Cloud, DevOps & Tooling**
+<sub>Python · open-weight models · MIT</sub>
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,vercel,netlify,docker,git,github,githubactions,figma,linux&theme=dark" alt="cloud" />
+<br clear="all">
 
-**AI / ML**
+<a href="https://github.com/CTAGRAM/smriti"><picture><source media="(prefers-color-scheme: dark)" srcset="art/smriti-dark.svg"><img src="art/smriti-light.svg" align="left" width="42%" alt="Three village homes stay lit with no signal; when a connection appears, their notes travel up to the district office"></picture></a>
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="aiml" />
-<br/>
-<img src="https://img.shields.io/badge/NumPy-1A120B?style=flat-square&logo=numpy&logoColor=F59E0B" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-1A120B?style=flat-square&logo=pandas&logoColor=F59E0B" alt="Pandas" />
-<img src="https://img.shields.io/badge/n8n-1A120B?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
-<img src="https://img.shields.io/badge/GPT--4-1A120B?style=flat-square&logo=openai&logoColor=F59E0B" alt="GPT-4" />
+### [Smriti](https://github.com/CTAGRAM/smriti)
 
-</div>
+Memory for India's village health workers. It works with no signal, then sends the danger signs first when a connection appears.
 
----
+<sub>Python · Qdrant Edge</sub>
 
-## 🤖 AI / ML Expertise
+<br clear="all">
 
-| Domain | Proficiency | Details |
-| :--- | :--- | :--- |
-| **Generative AI & LLMs** | `Advanced` | Prompt engineering, RAG, LLM-driven agents, structured tool-use & API integration |
-| **AI Agents & Orchestration** | `Advanced` | Autonomous multi-step agents, n8n + LLM pipelines, function/tool calling |
-| **Workflow Automation** | `Advanced` | n8n, event-driven webhooks, API orchestration, business-process automation |
-| **AI Voice & Conversational** | `Advanced` | VoIP AI calling, speech-to-text, sentiment & intent detection (multilingual) |
-| **Backend & API Engineering** | `Proficient` | FastAPI, Node/Nest, REST integrations, auth & secrets management |
-| **Machine Learning** | `Foundational` | PyTorch, scikit-learn, TensorFlow — model training & evaluation |
-| **Cloud Deployment** | `Proficient` | AWS / Azure / GCP, Vercel, real-world deployment & scaling |
+### For clients
 
----
+- **[Hefes Voice](https://rudraksh-bharti.vercel.app/work/hefes-voice/)**: a Polish-speaking voice agent that makes 200–300 calls a day.
+- **[GoodFor](https://rudraksh-bharti.vercel.app/work/goodfor/)**: scan any food or beauty product and get a health analysis back. Live on Google Play.
+- **[Go Legal](https://rudraksh-bharti.vercel.app/work/go-legal/)**: six workstreams across a regulated legal group in London.
+- **[ASTITWA AI](https://rudraksh-bharti.vercel.app/work/astitwa-ai/)**: my automation studio. $14,000+ delivered for clients in the UK and Poland.
 
-<a id="projects"></a>
+### Also on the bench
 
-## 🚀 Featured Projects
+[Pramaan](https://github.com/CTAGRAM/pramaan) turns NGO field photos into before-and-after evidence. [Nivaaran](https://github.com/CTAGRAM/nivaaran) sorts civic complaints by who needs help most. [Shorts Starter](https://github.com/CTAGRAM/zelva-style-shorts-starter) is a free agent skill for planning 2D-in-3D cartoon Shorts.
 
-<div align="center">
-<a href="https://github.com/CTAGRAM/blog-content-automation-ai-n8n">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CTAGRAM&repo=blog-content-automation-ai-n8n&theme=gruvbox&bg_color=1A120B&title_color=FBBF24&text_color=E8D6BE&icon_color=F59E0B&border_color=78350F" alt="blog-content-automation-ai-n8n" />
-</a>
-</div>
+<br>
 
-<details open>
-<summary><b>🥗 GoodFor — AI Product Intelligence Mobile App</b> &nbsp;·&nbsp; <code>🇬🇧 UK Health-Tech Client</code></summary>
-
-<br/>
-
-A UK consumer-health app that scans food & beauty products and instantly returns health analysis, NOVA processing scores, allergen flags, and AI-recommended healthier alternatives — with a GPT-4 chat assistant and per-family-member profiles. A Yuka-class product built for the UK market.
-
-| Aspect | Detail |
-| :--- | :--- |
-| **Stack** | Expo • React Native • TypeScript • Node.js • Express • PostgreSQL • Redis • GPT-4 • Computer Vision (OCR / Barcode) |
-| **Scale** | Millions of products across Open Food Facts, USDA & UK retail DBs · 100+ concurrent scans |
-| **Performance** | <200ms cached / <3s new-product lookup · 95%+ barcode accuracy · 99.9% test uptime |
-| **Security** | JWT auth · rate limiting · graceful multi-source fallback |
-| **Impact** | 4.8/5.0 from 50+ UK beta users · pre-launch to App Store & Play Store (Q1 2026) |
-| **Status** | Private client project · `goodfor.app` |
-
-</details>
-
-<details>
-<summary><b>📞 Hefes — AI Voice Dealer Outreach Platform</b> &nbsp;·&nbsp; <code>🇵🇱 Poland · $5,000+ revenue</code></summary>
-
-<br/>
-
-A three-stage automation pipeline that scrapes Poland's largest car marketplaces (Otomoto, OLX), recovers hidden dealer phone numbers, and runs an AI voice agent that calls dealers in natural Polish — detecting intent, scheduling appointments, and logging every outcome.
-
-| Aspect | Detail |
-| :--- | :--- |
-| **Stack** | Playwright • Python • Node.js • PostgreSQL • Redis • VoIP / Twilio • AI Voice (Polish) • Speech-to-Text + Sentiment |
-| **Scale** | 1,000+ listings/day scraped · 10,000+ dealer intelligence database |
-| **Performance** | 200–300 AI calls/day (3× manual) · 90%+ phone recovery · 12–15% positive-response rate |
-| **Security** | Proxy rotation · dedup logic · disclosed call recording · compliance logging |
-| **Impact** | **$5,000+ direct revenue** · ~$3–4k/mo labor saved · 99%+ uptime |
-| **Status** | Private client project (Hefes) |
-
-</details>
-
-<details>
-<summary><b>🖥️ LiveWall — Live Wallpaper App for macOS</b> &nbsp;·&nbsp; <code>🍏 Shipped Product</code></summary>
-
-<br/>
-
-A native macOS application that brings the desktop to life — turning videos and animations into smooth, energy-aware live wallpapers. _"Your desktop, alive."_
-
-| Aspect | Detail |
-| :--- | :--- |
-| **Stack** | macOS • Native desktop app • Live-wallpaper rendering engine |
-| **Platform** | macOS desktop |
-| **Highlights** | Real-time animated wallpapers · lightweight background rendering |
-| **Live Site** | **[livewall.astitwa.ai](https://livewall.astitwa.ai/)** |
-
-</details>
-
-<details>
-<summary><b>✍️ AI Blog Automation — Multi-Platform Content Engine</b> &nbsp;·&nbsp; <code>Public Repo</code></summary>
-
-<br/>
-
-An autonomous content pipeline built on n8n that researches, generates, and publishes content across **WordPress, LinkedIn & Facebook** end-to-end — hands-off.
-
-| Aspect | Detail |
-| :--- | :--- |
-| **Stack** | n8n • LLM APIs • WordPress / LinkedIn / Facebook APIs • Webhooks |
-| **What** | Topic research → AI generation → formatting → multi-platform publishing |
-| **Repository** | **[`CTAGRAM/blog-content-automation-ai-n8n`](https://github.com/CTAGRAM/blog-content-automation-ai-n8n)** |
-
-</details>
-
-<details>
-<summary><b>🏠 Real Estate Lead Automation & CRM · 🔗 LinkedIn Sales Funnel · 🚗 Vehicle Intelligence · 📜 Certificate Automation</b></summary>
-
-<br/>
-
-Additional production automation systems delivered for clients and internal ops:
-
-| System | What it does | Stack |
-| :--- | :--- | :--- |
-| **Real Estate Lead & CRM** | Lead capture → enrichment → CRM sync → automated follow-up | n8n • CRM APIs • Node.js |
-| **LinkedIn Sales Funnel** | Prospecting → AI-personalized outreach → nurture → analytics | Automation • LLM personalization |
-| **Vehicle Intelligence** | Marketplace scraping → normalization → pricing & market insights | Playwright • Python • PostgreSQL |
-| **Certificate Automation** | Bulk templated generation → automated delivery at scale | n8n • Templating • Email/Drive APIs |
-
-</details>
-
----
-
-<a id="experience"></a>
-
-## 💼 Experience
-
-### Founder & AI Automation Engineer — **ASTITWA AI**
-`2024 — Present`
-
-Run an AI automation studio delivering production-grade AI systems for international clients — owning the full lifecycle from problem identification and architecture through development, deployment, and measurable business impact.
-
-- Architected and shipped **AI mobile apps, AI voice-calling platforms, content engines, and data-intelligence systems** for clients in the **UK & Poland**.
-- Generated **$14,000+ in direct client revenue** and reduced manual operational costs by **60%+**.
-- Built end-to-end pipelines spanning **web scraping (Playwright), GPT-4 & computer vision, AI voice (VoIP), n8n automation, and scalable backends**.
-- Delivered systems running in **production, serving real users daily** with 99%+ uptime.
-
-`AI Agents` `Generative AI` `GPT-4` `Computer Vision` `AI Voice` `n8n` `Playwright` `FastAPI` `Node.js` `React Native` `PostgreSQL` `Docker`
-
----
-
-<a id="certs"></a>
-
-## 📜 Certifications
-
-<div align="center">
-
-**Anthropic**
-
-<img src="https://img.shields.io/badge/AI%20Fluency%3A%20Framework%20%26%20Foundations-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="AI Fluency" />
-<img src="https://img.shields.io/badge/Claude%20101-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude 101" />
-
-**Amazon Web Services &nbsp;·&nbsp; Google**
-
-<img src="https://img.shields.io/badge/AWS%20Solutions%20Architecture%20Simulation-B45309?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-<img src="https://img.shields.io/badge/Gemini%20Certified%20Educator-92400E?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
-
-**IBM**
-
-<img src="https://img.shields.io/badge/Cybersecurity%20Essentials-A16207?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Cybersecurity" />
-<img src="https://img.shields.io/badge/OOP%20in%20Java-A16207?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Java" />
-
-**Deloitte &nbsp;·&nbsp; Tavily &nbsp;·&nbsp; MIT ADT University**
-
-<img src="https://img.shields.io/badge/Technology%20Job%20Simulation-78350F?style=for-the-badge&logo=deloitte&logoColor=white" alt="Deloitte" />
-<img src="https://img.shields.io/badge/Tavily%20Web%20Search%20API-C2410C?style=for-the-badge&logoColor=white" alt="Tavily" />
-<img src="https://img.shields.io/badge/AI%20in%20Action%20Workshop-854D0E?style=for-the-badge&logoColor=white" alt="MIT ADT" />
-
-</div>
-
----
-
-<a id="analytics"></a>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=CTAGRAM&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&border_color=78350F&bg_color=1A120B&title_color=FBBF24&icon_color=F59E0B&text_color=E8D6BE&ring_color=FBBF24" alt="GitHub Stats" />
-<img height="180" src="https://nirzak-streak-stats.vercel.app/?user=CTAGRAM&hide_border=false&border=78350F&background=1A120B&stroke=F59E0B&ring=FBBF24&fire=EA580C&currStreakLabel=FBBF24&sideLabels=E8D6BE&dates=A98D6B&currStreakNum=FFF7ED&sideNums=FFF7ED" alt="Streak Stats" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CTAGRAM&layout=compact&include_all_commits=true&count_private=true&hide_border=false&border_color=78350F&bg_color=1A120B&title_color=FBBF24&text_color=E8D6BE&langs_count=10" alt="Top Languages" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CTAGRAM&bg_color=1A120B&color=FBBF24&line=F59E0B&point=FFF7ED&area=true&hide_border=true&title_color=FBBF24" alt="Activity Graph" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CTAGRAM/CTAGRAM/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CTAGRAM/CTAGRAM/output/snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/CTAGRAM/CTAGRAM/output/snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```yaml
-learning:
-  - Advanced LLM agent orchestration & RAG architectures
-  - Scalable MLOps & cloud-native deployment
-  - Networking & systems fundamentals
-
-building:
-  - ASTITWA AI — production AI systems for international clients
-  - GoodFor — AI product-intelligence app (UK, pre-launch)
-  - LiveWall — live wallpaper app for macOS (livewall.astitwa.ai)
-
-exploring:
-  - Multi-agent systems & autonomous tool-use
-  - AI voice & real-time conversational systems
-
-open_to:
-  - AI / Automation Engineering roles & internships
-  - Freelance automation projects
-  - Open-source collaboration
-```
-
----
-
-<a id="connect"></a>
-
-## 🌐 Connect
-
-<div align="center">
-
-<a href="mailto:rudrabhar21@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://linkedin.com/in/rudraksh-bharti-7579722ba"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/CTAGRAM"><img src="https://img.shields.io/badge/GitHub-1A120B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://x.com/OCTAAIAG"><img src="https://img.shields.io/badge/X-1A120B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://livewall.astitwa.ai/"><img src="https://img.shields.io/badge/Portfolio-D97706?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
-
-</div>
-
----
-
-<div align="center">
-
-> _"Turning complex business operations into simple, impact-driven workflows."_
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FBBF24,50:D97706,100:92400E&height=120&section=footer" alt="footer" />
-
-</div>
+<p align="center">
+  <a href="https://rudraksh-bharti.vercel.app/#contact">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="art/blank-dark.svg">
+      <img src="art/blank-light.svg" width="42%" alt="A worker lights a blank lantern and lets it rise. Nothing is written on it yet">
+    </picture>
+  </a>
+</p>
+
+<p align="center">This lantern is still blank. <a href="https://rudraksh-bharti.vercel.app/#contact">Tell me the boring part</a>.</p>
